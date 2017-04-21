@@ -1,0 +1,62 @@
+# Step 1: Setup Discord Bot
+1. Go to the [Bot creation page](https://discordapp.com/developers/applications/me/create).
+
+2. Enter the name of your bot in the "APP NAME" section
+
+3. (Optional) If you'd like, add an App Description and an App Icon (Avatar)
+
+4. Press the "Create App" button 
+
+ ![Step 4](https://puu.sh/vr8DB/82a4f3644d.png)
+
+5. Click "Create a Bot User"
+
+ ![Step 5](https://puu.sh/vr8HH/14c0b52ccf.png)
+
+
+# Step 2: Invite the Bot to your Server
+1. In the "APP DETAILS" section, look for "CLIENT ID"
+
+ ![Step 1](https://puu.sh/vr8WS/de88c97701.png)
+
+2. Replace `CLIENT_ID_HERE` with your Client ID in the following link: `https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_HERE&scope=bot`. For example, if your Client ID was `304822618350157836`, then your link should be `https://discordapp.com/oauth2/authorize?client_id=304822618350157836&scope=bot`
+
+3. Open the link you created in previous step in your browser. Select a server to join from the list. You must have server-management privileges on the server, or else it will not show up on the list. If you do not have server-management privileges, give the link to an admin of the server and ask them to add it. If you get "Unknown Error", please make sure you created a bot user (see step 5 in "Setup Discord Bot"). Press "Authorize" to continue
+
+ ![Step 3](https://puu.sh/vr9ey/81bbf2476a.png)
+
+4. You or a server admin must give your Bot permissions to enter every voice channel (or at least every channel you have access to). A quick and easy way to do this is to ask the admin to assign the bot the same role(s) that you have on the server.
+
+
+# Step 3: Plugin Setup
+1. TO-DO
+
+
+# Step 4: Filling in the boxes
+1. In Discord, enable Developer Mode by going to User Settings -> Appearance -> Check "Developer Mode".
+
+ ![Step 1](https://puu.sh/vr9Ql/9c53d7c755.png)
+
+2. Using right panel that shows online users, right click your name and click "Copy ID" at the bottom.
+
+ ![Step 2](https://puu.sh/vr9Yi/92ecf8187f.png)
+
+3. Put this ID in the "Discord ID" section of the Plugin
+
+ ![Step 3](https://puu.sh/vra3l/e3603bd4d8.png)
+
+4. Go to the [Bot management page](https://discordapp.com/developers/applications/me) and select your Bot. 
+
+5. Under "App Bot User" there should be a field for "Token". Click "click to reveal" and copy this Token.
+
+ ![Step 5](https://puu.sh/vragr/c3e9332672.png)
+
+6. Uncheck "Public Bot" to avoid abuse, and save your changes.
+
+7. Put the Token that you copied in the "Discord Bot Token" section of the Plugin. Do not share this token with others.
+
+ ![Step 7](https://puu.sh/vral2/d9bd09d18e.png)
+
+# Using the Bot
+
+If all is setup correctly, all you have to do is press "Connect" in the plugin to make the bot go online. Enter a voice channel, then press "Join Channel" and the bot will join the same channel as you.
