@@ -29,7 +29,19 @@
 
 
 # Step 3: Plugin Setup
-1. TO-DO
+1. Download ACT-Discord-Triggers.zip from the [Releases](https://github.com/Makar8000/ACT-Discord-Triggers/releases) page.
+
+2. Unzip the contents to the folder you have Advanced Combat Tracker installed.
+
+3. Run Advanced Combat Tracker as Administrator.
+
+4. Click the Plugins tab and press "Browse"
+
+5. Open `ACT_DiscordTriggers.dll`
+
+6. Press "Add/Enable Plugin" in ACT.
+
+7. Click on the newly created "Discord Triggers" tab.
 
 
 # Step 4: Filling in the boxes
