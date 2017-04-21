@@ -19,13 +19,13 @@
 
  ![Step 1](https://puu.sh/vr8WS/de88c97701.png)
 
-2. Replace `CLIENT_ID_HERE` with your Client ID in the following link: `https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_HERE&scope=bot`. For example, if your Client ID was `304822618350157836`, then your link should be `https://discordapp.com/oauth2/authorize?client_id=304822618350157836&scope=bot`
+2. Replace `CLIENT_ID_HERE` with your Client ID in the following link: ` https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_HERE&scope=bot&permissions=8 `. For example, if your Client ID was `304822618350157836`, then your link should be ` https://discordapp.com/oauth2/authorize?client_id=304822618350157836&scope=bot&permissions=8 `
 
 3. Open the link you created in previous step in your browser. Select a server to join from the list. You must have server-management privileges on the server, or else it will not show up on the list. If you do not have server-management privileges, give the link to an admin of the server and ask them to add it. If you get "Unknown Error", please make sure you created a bot user (see step 5 in "Setup Discord Bot"). Press "Authorize" to continue
 
  ![Step 3](https://puu.sh/vr9ey/81bbf2476a.png)
 
-4. You or a server admin must give your Bot permissions to enter every voice channel (or at least every channel you have access to). A quick and easy way to do this is to ask the admin to assign the bot the same role(s) that you have on the server.
+4. Unless the option was unchecked, your Bot should have Administrator privileges. Please note that your Bot must be able to access all voice channels that you, the user, are able to connect to. If your server admin does not want your Bot to have Administrator privileges, then please ask them to give the bot the same permissions that you have on the server. 
 
 
 # Step 3: Plugin Setup
