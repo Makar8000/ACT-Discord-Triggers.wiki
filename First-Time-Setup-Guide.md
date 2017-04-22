@@ -44,30 +44,16 @@
 7. Click on the newly created "Discord Triggers" tab.
 
 
-# Step 4: Filling in the boxes
-1. In Discord, enable Developer Mode by going to User Settings -> Appearance -> Check "Developer Mode".
+# Step 4: Grabbing your Bot Token
+1. Go to the [Bot management page](https://discordapp.com/developers/applications/me) and select your Bot. 
 
- ![Step 1](https://puu.sh/vr9Ql/9c53d7c755.png)
+2. Under "App Bot User" there should be a field for "Token". Click "click to reveal" and copy this Token.
 
-2. Using right panel that shows online users, right click your name and click "Copy ID" at the bottom.
+ ![Step 2](https://puu.sh/vragr/c3e9332672.png)
 
- ![Step 2](https://puu.sh/vr9Yi/92ecf8187f.png)
+3. Put the Token that you copied in the "Discord Bot Token" section of the Plugin. Do not share this token with others.
 
-3. Put this ID in the "Discord ID" section of the Plugin
-
- ![Step 3](https://puu.sh/vra3l/e3603bd4d8.png)
-
-4. Go to the [Bot management page](https://discordapp.com/developers/applications/me) and select your Bot. 
-
-5. Under "App Bot User" there should be a field for "Token". Click "click to reveal" and copy this Token.
-
- ![Step 5](https://puu.sh/vragr/c3e9332672.png)
-
-6. Uncheck "Public Bot" to avoid abuse, and save your changes.
-
-7. Put the Token that you copied in the "Discord Bot Token" section of the Plugin. Do not share this token with others.
-
- ![Step 7](https://puu.sh/vral2/d9bd09d18e.png)
+ ![Step 3](https://puu.sh/vsj5y/d43fbdd787.png)
 
 # Using the Bot
 
