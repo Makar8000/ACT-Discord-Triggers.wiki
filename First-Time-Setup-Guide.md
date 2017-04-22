@@ -25,7 +25,7 @@
 
  ![Step 3](https://puu.sh/vr9ey/81bbf2476a.png)
 
-4. Unless the option was unchecked, your Bot should have Administrator privileges. Please note that your Bot must be able to access all voice channels that you, the user, are able to connect to. If your server admin does not want your Bot to have Administrator privileges, then please ask them to give the bot the same permissions that you have on the server. 
+4. Unless the option was unchecked, your Bot should have Administrator privileges. Please note that your Bot must be able to access all voice channels that you want it to be able to join. If your server admin does not want your Bot to have Administrator privileges, then please ask them to give the bot access to the desired voice channels. 
 
 
 # Step 3: Plugin Setup
