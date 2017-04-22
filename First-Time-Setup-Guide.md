@@ -1,3 +1,6 @@
+# Prerequisites
+This plugin requires [Microsoft .NET Framework 4.6.2](https://www.microsoft.com/en-us/download/details.aspx?id=53344) or later.
+
 # Step 1: Setup Discord Bot
 1. Go to the [Bot creation page](https://discordapp.com/developers/applications/me/create).
 
