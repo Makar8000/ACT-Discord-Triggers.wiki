@@ -55,6 +55,8 @@
 
  ![Step 3](https://puu.sh/vsj5y/d43fbdd787.png)
 
+4. Restart ACT and you are finished!
+
 # Using the Bot
 
 If all is setup correctly, all you have to do is press "Connect" in the plugin to make the bot go online. Enter a voice channel, then press "Join Channel" and the bot will join the same channel as you. The token and ID you entered will save when you close ACT so you do not have to enter that again.
