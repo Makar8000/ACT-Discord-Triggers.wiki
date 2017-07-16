@@ -63,3 +63,7 @@ This plugin requires [Microsoft .NET Framework 4.6.2](https://www.microsoft.com/
 # Using the Bot
 
 If all is setup correctly (and I didn't break something), the discord bot will go online every time you start ACT. Select a server and channel from the drop-down boxes and press "Join Channel" to make the bot join that channel. The token and ID you entered will save when you close ACT so you do not have to enter that again.
+
+# Known Issues
+
+Please see the [issues](https://github.com/Makar8000/ACT-Discord-Triggers/issues) page for a list of known bugs.
