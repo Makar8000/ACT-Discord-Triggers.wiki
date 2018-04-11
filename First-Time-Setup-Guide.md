@@ -34,17 +34,19 @@ This plugin requires [Microsoft .NET Framework 4.6.2](https://www.microsoft.com/
 # Step 3: Plugin Setup
 1. Download ACT-Discord-Triggers.zip from the [Releases](https://github.com/Makar8000/ACT-Discord-Triggers/releases) page.
 
-2. Unzip the contents to the folder you have Advanced Combat Tracker installed.
+2. Right click the zip file, open "Properties" and [unblock](https://i.imgur.com/1jKkccl.png) the zip if necessary.
 
-3. Run Advanced Combat Tracker as Administrator.
+3. Extract and place the `DiscordTriggers` folder where Advanced Combat Tracker is installed.
 
-4. Click the Plugins tab and press "Browse"
+4. Run Advanced Combat Tracker as Administrator.
 
-5. Open `ACT_DiscordTriggers.dll`
+5. Click the Plugins tab and press "Browse"
 
-6. Press "Add/Enable Plugin" in ACT.
+6. Open `ACT_DiscordTriggers.dll`
 
-7. Click on the newly created "Discord Triggers" tab.
+7. Press "Add/Enable Plugin" in ACT.
+
+8. Click on the newly created "Discord Triggers" tab.
 
 
 # Step 4: Grabbing your Bot Token
