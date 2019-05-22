@@ -4,12 +4,14 @@ If the below solutions do not address your problem, please open an [issue](https
 * Did you follow the instructions & prerequisites listed in the [first time setup guide](https://github.com/Makar8000/ACT-Discord-Triggers/wiki/First-Time-Setup-Guide#prerequisites)?
 * Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the zip folder and/or all DLLs before loading the plugin
 * Try temporarily disabling other plugins such as `OverlayPlugin.dll` and any `ACT.Hojoring` plugins _then_ restarting ACT.
+* If you are updating the Discord Plugin from a version prior to 1.0.0.0, make sure that none of the [old files](https://github.com/Makar8000/ACT-Discord-Triggers/issues/29#issuecomment-381381026) are in the root of the ACT folder. If you are uncomfortable with modifying this, then a clean re-install of ACT will work too.
 * **When debugging or upgrading ACT plugins, ALWAYS restart ACT after adding or removing them.** Simply enabling/disabling them is not enough.
 
 ### The plugin loads but the Server and/or Channel list is empty.
 * Make sure you are using the latest version of the plugin.
 * Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the zip folder and/or all DLLs before loading the plugin
 * If you use `OverlayPlugin.dll`, try disabling it then restarting ACT. If this fixes your issue, then you need to replace `Newtonsoft.Json.dll` in the `OverlayPlugin` plugin with the one in the Discord Plugin's folder.
+* If you are updating the Discord Plugin from a version prior to 1.0.0.0, make sure that none of the [old files](https://github.com/Makar8000/ACT-Discord-Triggers/issues/29#issuecomment-381381026) are in the root of the ACT folder. If you are uncomfortable with modifying this, then a clean re-install of ACT will work too.
 
 ## FAQ
 ### How can I select which triggers I want sent to discord and which I want to be kept for personal callouts?
