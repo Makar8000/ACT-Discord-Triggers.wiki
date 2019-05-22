@@ -1,0 +1,19 @@
+## Common Issues & Resolutions
+If the below solutions do not address your problem, please open an [issue](https://github.com/Makar8000/ACT-Discord-Triggers/issues/new) on GitHub with screenshots and as much detail as possible (including logs listed by the plugin).
+### I am getting an unable to resolve assembly error when loading the plugin.
+* Did you follow the instructions & prerequisites listed in the [first time setup guide](https://github.com/Makar8000/ACT-Discord-Triggers/wiki/First-Time-Setup-Guide#prerequisites)?
+* Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the zip folder and/or all DLLs before loading the plugin
+* Try temporarily disabling other plugins such as `OverlayPlugin.dll` and any `ACT.Hojoring` plugins _then_ restarting ACT.
+* **When debugging or upgrading ACT plugins, ALWAYS restart ACT after adding or removing them.** Simply enabling/disabling them is not enough.
+
+### The plugin loads but the Server and/or Channel list is empty.
+* Make sure you are using the latest version of the plugin.
+* Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the zip folder and/or all DLLs before loading the plugin
+* If you use `OverlayPlugin.dll`, try disabling it then restarting ACT. If this fixes your issue, then you need to replace `Newtonsoft.Json.dll` in the `OverlayPlugin` plugin with the one in the Discord Plugin's folder.
+
+## FAQ
+### How can I select which triggers I want sent to discord and which I want to be kept for personal callouts?
+You can achieve this using [Triggernometry](http://wiki.ensemblefc.com/index.php?title=Triggernometry). After you install the Triggernometry plugin, import all of you old Custom Triggers by clicking the Import button. After the import is completed, modify each trigger that you use for personal use and set the option to override the hook sound to ACT setting. All triggers _except_ the ones with this setting will be routed to the bot. More detailed explanation with screenshots coming soon.
+
+### Can I use TTS.Yukkuri with this?
+No, but the latest version of [ACT.Hojoring](https://github.com/anoyetta/ACT.Hojoring/releases/latest) added support for discord, so if you need to use TTS.Yukkuri then you can refer to that,
