@@ -1,4 +1,4 @@
-## Common Issues & Resolutions
+## Common Issues
 If the below solutions do not address your problem, please open an [issue](https://github.com/Makar8000/ACT-Discord-Triggers/issues/new) on GitHub with screenshots and as much detail as possible (including logs listed by the plugin).
 ### I am getting an unable to resolve assembly error when loading the plugin.
 * Did you follow the instructions & prerequisites listed in the [first time setup guide](https://github.com/Makar8000/ACT-Discord-Triggers/wiki/First-Time-Setup-Guide#prerequisites)?
