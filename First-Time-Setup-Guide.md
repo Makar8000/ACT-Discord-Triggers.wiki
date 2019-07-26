@@ -24,7 +24,7 @@ This plugin requires [Microsoft .NET Framework 4.6.2](https://www.microsoft.com/
 
 2. Replace `CLIENT_ID_HERE` with your Client ID in the following link: ` https://discordapp.com/oauth2/authorize?client_id=CLIENT_ID_HERE&scope=bot&permissions=8 `. For example, if your Client ID was `304822618350157836`, then your link should be ` https://discordapp.com/oauth2/authorize?client_id=304822618350157836&scope=bot&permissions=8 `
 
-3. Open the link you created in previous step in your browser. Select a server to join from the list. You must have server-management privileges on the server, or else it will not show up on the list. If you do not have server-management privileges, give the link to an admin of the server and ask them to add it. If you get "Unknown Error", please make sure you created a bot user (see step 5 in "Setup Discord Bot"). Press "Authorize" to continue
+3. Open the link you created in previous step in your browser. Select a server to join from the list. You must have server-management privileges on the server, or else it will not show up on the list. If you do not have server-management privileges, give the link to an admin of the server and ask them to add it. If you get "Unknown Error", please make sure you created a bot user (see step 5 in "Setup Discord Bot"). Press "Authorize" to continue.
 
  ![Step 3](https://puu.sh/vr9ey/81bbf2476a.png)
 
@@ -36,13 +36,13 @@ This plugin requires [Microsoft .NET Framework 4.6.2](https://www.microsoft.com/
 
 2. Right click the zip file, open "Properties" and [unblock](https://i.imgur.com/1jKkccl.png) the zip if necessary.
 
-3. Extract and place the `DiscordTriggers` folder where Advanced Combat Tracker is installed.
+3. Extract and place the `DiscordTriggers` folder where Advanced Combat Tracker is installed or in the `%APPDATA$\Advanced Combat Tracker\Plugins\` folder.
 
 4. Run Advanced Combat Tracker as Administrator.
 
-5. Click the Plugins tab and press "Browse"
+5. Click the Plugins tab and press "Browse".
 
-6. Open `ACT_DiscordTriggers.dll`
+6. Open `ACT_DiscordTriggers.dll`.
 
 7. Press "Add/Enable Plugin" in ACT.
 
