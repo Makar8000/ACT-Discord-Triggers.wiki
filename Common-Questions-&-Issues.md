@@ -18,7 +18,9 @@ If the below solutions do not address your problem, please open an [issue](https
 
 ## FAQ
 ### How can I select which triggers I want sent to discord and which I want to be kept for personal callouts?
-You can achieve this using [Triggernometry](http://wiki.ensemblefc.com/index.php?title=Triggernometry). After you install the Triggernometry plugin, import all of you old Custom Triggers by clicking the Import button. After the import is completed, modify each trigger that you use for personal use and set the option to override the hook sound to ACT setting. All triggers _except_ the ones with this setting will be routed to the bot. More detailed explanation with screenshots coming soon.
+You can achieve this using [Triggernometry](http://wiki.ensemblefc.com/index.php?title=Triggernometry). After you install the Triggernometry plugin, go to Triggernometry Settings -> Edit Configuration -> Audio tab -> Check the boxes that say "Use ACT for playing text-to-speech/audio files". 
+
+Next, you can import your old triggers from the Custom Triggers tab into Triggernometry. You can do this by simply pressing the Import button in the Triggernometry plugin tab and selecting the option for importing existing triggers. After the import is completed, modify each trigger that you use for personal use and set the option to override the hook sound to ACT setting. All triggers _except_ the ones with this setting will be routed to the bot. A more detailed explanation with screenshots should be coming soon.
 
 ### Can I use TTS.Yukkuri with this?
-No, but the latest version of [ACT.Hojoring](https://github.com/anoyetta/ACT.Hojoring/releases/latest) added support for discord, so if you need to use TTS.Yukkuri then you can refer to that,
+No, but the latest version of [ACT.Hojoring](https://github.com/anoyetta/ACT.Hojoring/releases/latest) added support for discord, so if you need to use TTS.Yukkuri then you can refer to that.
