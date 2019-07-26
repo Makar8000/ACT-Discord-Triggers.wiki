@@ -73,3 +73,7 @@ If all is setup correctly (and I didn't break something), the discord bot will g
 # Known Issues
 
 Please see the [issues](https://github.com/Makar8000/ACT-Discord-Triggers/issues) page for a list of known bugs.
+
+# Help!
+
+Please see the [Common Questions and Issues](https://github.com/Makar8000/ACT-Discord-Triggers/wiki/Common-Questions-&-Issues) page.
