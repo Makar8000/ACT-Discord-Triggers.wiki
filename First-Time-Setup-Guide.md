@@ -46,7 +46,11 @@ This plugin requires [Microsoft .NET Framework 4.6.2](https://www.microsoft.com/
 
 7. Press "Add/Enable Plugin" in ACT.
 
-8. Click on the newly created "Discord Triggers" tab.
+8. Use the Up/Down arrows to move `ACT_DiscordTriggers.dll` to the top of the plugin list. This is so that the plugin is loaded first.
+
+9. Restart ACT.
+
+10. Click on the newly created "Discord Triggers" tab.
 
 
 # Step 4: Grabbing your Bot Token
