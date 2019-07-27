@@ -5,7 +5,6 @@ If the below solutions do not address your problem, please open an [issue](https
 * Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the zip folder and/or all DLLs before loading the plugin.
 * Make sure the plugin is loading before other plugins (especially OverlayPlugin.dll) in ACT. It should be at the top of the list in the plugins tab.
 * If updating from an older version, try deleting your old discord plugin folder and re-downloading from the releases page. 
-* Try temporarily disabling other plugins such as `OverlayPlugin.dll` and any `ACT.Hojoring` plugins _then_ restarting ACT.
 * If you are updating the Discord Plugin from a version prior to 1.0.0.0, make sure that none of the [old files](https://github.com/Makar8000/ACT-Discord-Triggers/issues/29#issuecomment-381381026) are in the root of the ACT folder. If you are uncomfortable with modifying this, then a clean re-install of ACT will work too.
 * **When debugging or upgrading ACT plugins, ALWAYS restart ACT after adding or removing them.** Simply enabling/disabling them is not enough.
 
@@ -13,7 +12,6 @@ If the below solutions do not address your problem, please open an [issue](https
 * Make sure you are using the latest version of the plugin. If you are updating from an old version, delete the old folder to avoid possible resolve issues.
 * Make sure this plugin is the first to load into ACT before any other plugins (especially OverlayPlugin.dll). You can do this by using the arrows in the ACT Plugins tab. It needs to be at the top of the list.
 * Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the zip folder and/or all DLLs before loading the plugin
-* If you use `OverlayPlugin.dll`, try disabling it then restarting ACT. If this fixes your issue, then you need to replace `Newtonsoft.Json.dll` in the `OverlayPlugin` plugin with the one in the Discord Plugin's folder.
 * If you are updating the Discord Plugin from a version prior to 1.0.0.0, make sure that none of the [old files](https://github.com/Makar8000/ACT-Discord-Triggers/issues/29#issuecomment-381381026) are in the root of the ACT folder. If you are uncomfortable with modifying this, then a clean re-install of ACT will work too.
 
 ## FAQ
