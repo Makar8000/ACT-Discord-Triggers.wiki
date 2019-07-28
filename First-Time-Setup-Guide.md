@@ -36,7 +36,7 @@ This plugin requires [Microsoft .NET Framework 4.6.2](https://www.microsoft.com/
 
 2. Right click the zip file, open "Properties" and [unblock](https://i.imgur.com/1jKkccl.png) the zip if necessary.
 
-3. Extract and place the `DiscordTriggers` folder where Advanced Combat Tracker is installed or in the `%APPDATA$\Advanced Combat Tracker\Plugins\` folder.
+3. Extract and place the `DiscordTriggers` folder where Advanced Combat Tracker is installed or in the `%APPDATA%\Roaming\Advanced Combat Tracker\Plugins\` folder.
 
 4. Run Advanced Combat Tracker as Administrator.
 
