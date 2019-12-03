@@ -46,7 +46,7 @@ This plugin requires [Microsoft .NET Framework 4.6.2](https://dotnet.microsoft.c
 
 7. Press "Add/Enable Plugin" in ACT.
 
-8. Use the Up/Down arrows to move `ACT_DiscordTriggers.dll` to the top of the plugin list. This is so that the plugin is loaded first.
+8. Use the Up/Down arrows to move `ACT_DiscordTriggers.dll` to the top of the plugin list. This is so that the plugin is loaded first. Note: if you are using ngld's overlayplugin, then discord triggers should be loaded after (below) that.
 
 9. Restart ACT.
 
