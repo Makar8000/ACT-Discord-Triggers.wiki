@@ -18,7 +18,7 @@ If the below solutions do not address your problem, please open an [issue](https
 
 ## FAQ
 ### How can I select which triggers I want sent to discord and which I want to be kept for personal callouts?
-You can achieve this using [Triggernometry](http://wiki.ensemblefc.com/index.php?title=Triggernometry). After you install the Triggernometry plugin, go to Triggernometry Settings -> Edit Configuration -> Audio tab -> Check the boxes that say "Use ACT for playing text-to-speech/audio files". 
+You can achieve this using [Triggernometry](https://github.com/paissaheavyindustries/Triggernometry/releases). After you install the Triggernometry plugin, go to Triggernometry Settings -> Edit Configuration -> Audio tab -> Check the boxes that say "Use ACT for playing text-to-speech/audio files". 
 
 Next, you can import your old triggers from the Custom Triggers tab into Triggernometry. You can do this by simply pressing the Import button in the Triggernometry plugin tab and selecting the option for importing existing triggers. After the import is completed, modify each trigger that you use for personal use and set the option to override the hook sound to ACT setting. All triggers _except_ the ones with this setting will be routed to the bot. A more detailed explanation with screenshots should be coming soon.
 
