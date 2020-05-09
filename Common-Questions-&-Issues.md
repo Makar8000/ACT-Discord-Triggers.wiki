@@ -2,8 +2,8 @@
 If the below solutions do not address your problem, please open an [issue](https://github.com/Makar8000/ACT-Discord-Triggers/issues/new) on GitHub with screenshots and as much detail as possible (including logs listed by the plugin).
 ### I am getting an unable to resolve assembly error when loading the plugin.
 * Did you follow the instructions & prerequisites listed in the [first time setup guide](https://github.com/Makar8000/ACT-Discord-Triggers/wiki/First-Time-Setup-Guide#prerequisites)?
-* Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the zip folder and/or all DLLs before loading the plugin.
-* Make sure the plugin is loading before other plugins (but after ngld's OverlayPlugin.dll) in ACT. It should be at the top of the list in the plugins tab.
+* Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the DLL file before loading the plugin.
+* Make sure the plugin is loading before other plugins (but after [below] ngld's OverlayPlugin.dll) in ACT. It should be at the top of the list in the plugins tab.
 * If you are using OverlayPlugin.dll, make sure you are using [ngld's version](https://github.com/ngld/OverlayPlugin/releases) and not rainbowmage.
 * If updating from an older version, try deleting your old discord plugin folder and re-downloading from the releases page. 
 * If you are updating the Discord Plugin from a version prior to 1.0.0.0, make sure that none of the [old files](https://github.com/Makar8000/ACT-Discord-Triggers/issues/29#issuecomment-381381026) are in the root of the ACT folder. If you are uncomfortable with modifying this, then a clean re-install of ACT will work too.
@@ -13,7 +13,7 @@ If the below solutions do not address your problem, please open an [issue](https
 * Make sure you are using the latest version of the plugin. If you are updating from an old version, delete the old folder to avoid possible resolve issues.
 * Make sure this plugin is the first to load into ACT before any other plugins (but after ngld's OverlayPlugin.dll). You can do this by using the arrows in the ACT Plugins tab. It needs to be at the top of the list.
 * If you are using OverlayPlugin.dll, make sure you are using [ngld's version](https://github.com/ngld/OverlayPlugin/releases) and not rainbowmage.
-* Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the zip folder and/or all DLLs before loading the plugin
+* Make sure you [unblock](https://i.imgur.com/1jKkccl.png) the DLL file before loading the plugin
 * If you are updating the Discord Plugin from a version prior to 1.0.0.0, make sure that none of the [old files](https://github.com/Makar8000/ACT-Discord-Triggers/issues/29#issuecomment-381381026) are in the root of the ACT folder. If you are uncomfortable with modifying this, then a clean re-install of ACT will work too.
 
 ## FAQ
