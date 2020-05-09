@@ -36,7 +36,7 @@ This plugin requires [Microsoft .NET Framework 4.6.2](https://dotnet.microsoft.c
 
 2. Right click the `ACT_DiscordTriggers.dll` file, open "Properties" and [unblock](https://i.imgur.com/1jKkccl.png) the dll if necessary.
 
-3. Place the `ACT_DiscordTriggers.dll` file `%APPDATA%\Roaming\Advanced Combat Tracker\Plugins\` folder.
+3. Place the `ACT_DiscordTriggers.dll` file in the `%APPDATA%\Roaming\Advanced Combat Tracker\Plugins\` folder.
 
 4. Run Advanced Combat Tracker as Administrator.
 
