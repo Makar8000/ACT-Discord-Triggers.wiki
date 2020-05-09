@@ -32,11 +32,11 @@ This plugin requires [Microsoft .NET Framework 4.6.2](https://dotnet.microsoft.c
 
 
 # Step 3: Plugin Setup
-1. Download ACT-Discord-Triggers.zip from the [Releases](https://github.com/Makar8000/ACT-Discord-Triggers/releases) page.
+1. Download `ACT_DiscordTriggers.dll` from the [Releases](https://github.com/Makar8000/ACT-Discord-Triggers/releases) page.
 
-2. Right click the zip file, open "Properties" and [unblock](https://i.imgur.com/1jKkccl.png) the zip if necessary.
+2. Right click the `ACT_DiscordTriggers.dll` file, open "Properties" and [unblock](https://i.imgur.com/1jKkccl.png) the dll if necessary.
 
-3. Extract and place the `DiscordTriggers` folder where Advanced Combat Tracker is installed or in the `%APPDATA%\Roaming\Advanced Combat Tracker\Plugins\` folder.
+3. Place the `ACT_DiscordTriggers.dll` file `%APPDATA%\Roaming\Advanced Combat Tracker\Plugins\` folder.
 
 4. Run Advanced Combat Tracker as Administrator.
 
