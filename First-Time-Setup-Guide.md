@@ -1,5 +1,6 @@
 # Prerequisites
 This plugin requires [Microsoft .NET Framework 4.6.2](https://dotnet.microsoft.com/download/dotnet-framework) or later.
+
 Supported operating systems are Windows 8+. 
 
 # Step 1: Setup Discord Bot
