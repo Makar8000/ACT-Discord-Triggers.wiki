@@ -48,11 +48,9 @@ Supported operating systems are Windows 8+.
 
 7. Press "Add/Enable Plugin" in ACT.
 
-8. Use the Up/Down arrows to move `ACT_DiscordTriggers.dll` to the top of the plugin list. This is so that the plugin is loaded first. Note: if you are using ngld's overlayplugin, then discord triggers should be loaded after (below) that.
+8. Restart ACT.
 
-9. Restart ACT.
-
-10. Click on the newly created "Discord Triggers" tab.
+9. Click on the newly created "Discord Triggers" tab.
 
 
 # Step 4: Grabbing your Bot Token
