@@ -68,7 +68,7 @@ Supported operating systems are Windows 8+.
 
 # Using the Bot
 
-If all is setup correctly (and I didn't break something), the discord bot will go online every time you start ACT. Select a server and channel from the drop-down boxes and press "Join Channel" to make the bot join that channel. The token and ID you entered will save when you close ACT so you do not have to enter that again.
+If all is setup correctly, the discord bot will go online every time you start ACT. Select a server and channel from the drop-down boxes and press "Join Channel" to make the bot join that channel. The token and ID you entered will save when you close ACT so you do not have to enter that again.
 
 # Known Issues
 
